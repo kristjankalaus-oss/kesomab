@@ -1,0 +1,12 @@
+{
+  "name": "kesomab",
+  "version": "1.0.0",
+  "description": "Toodete ja toiduainete omanikustruktuuri kontrollija ja Eesti kohalike alternatiivide otsing",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

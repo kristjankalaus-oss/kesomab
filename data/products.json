@@ -1,0 +1,549 @@
+[
+  {
+    "id": "kalev-sokolaad",
+    "name": "Kalev šokolaadid ja kommid",
+    "brand": "Kalev",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Eestis (Jüri tehas, annab tööd kohalikele), kuid kasum ja omand kuulub Norra börsikontsernile.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Kalev", "country": "Eesti" },
+      { "level": "Eesti tootja", "name": "Orkla Eesti AS", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Orkla ASA (Oslo börs)", "country": "Norra" },
+      { "level": "Suurimad aktsionärid", "name": "Canica AS (Stein Erik Hagen), Folketrygdfondet, rahvusvahelised fondid", "country": "Norra / Rahvusvaheline" }
+    ],
+    "source": "Äriregister & Orkla ASA aastaaruanne",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Ajalooline Eesti bränd ja tehas Harjumaal, kuid alates 2010. aastast kuulub täielikult Norra suurkontsernile Orkla ASA."
+  },
+  {
+    "id": "chocolala-sokolaad",
+    "name": "Chocolala käsitööšokolaadid",
+    "brand": "Chocolala",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Valmistatud Eestis (Tallinnas), 100% Eesti kapitalil ettevõte.",
+    "parentCompany": "Chocolala OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Chocolala", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Chocolala OÜ (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti pereettevõtte loodud šokolaaditootja, mille kogu tootmine ja omand asuvad Eestis."
+  },
+  {
+    "id": "karu-talu-sokolaad",
+    "name": "Karu Talu Šokolaad",
+    "brand": "Karu Talu",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Valmistatud Eestis, 100% Eesti väikeettevõte.",
+    "parentCompany": "Karu Talu Šokolaad OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Karu Talu Šokolaad", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Karu Talu Šokolaad OÜ (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "100% Eesti omanikele kuuluv taimsete ja käsitöömaiustuste tootja."
+  },
+  {
+    "id": "milka-oreo",
+    "name": "Milka šokolaad / Oreo küpsised",
+    "brand": "Milka / Oreo",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "USA",
+    "producedInEstonia": false,
+    "productionNote": "Toodetud välismaal (peamiselt EL-i suurtes tehastes).",
+    "parentCompany": "Mondelēz International Inc.",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Milka / Oreo / Toblerone", "country": "Rahvusvaheline" },
+      { "level": "Emaettevõte", "name": "Mondelēz International Inc. (NASDAQ: MDLZ)", "country": "USA" },
+      { "level": "Suurimad varahaldusfondid", "name": "The Vanguard Group, BlackRock, State Street Corp.", "country": "USA (globaalsed fondid)" }
+    ],
+    "source": "SEC avalikud aktsionäride aruanded",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Globaalne USA toidukorporatsioon, mille suurimad institutsionaalsed osanikud on maailma suurimad varahaldusfirmad."
+  },
+  {
+    "id": "valio-alma-piim",
+    "name": "Alma piim, jogurtid ja kohupiimad",
+    "brand": "Alma (Valio)",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Valmistatud Eestis (Laeva ja Võru meiereid) Eesti toorpiimast, kuid omanik on Soome ühistu.",
+    "parentCompany": "Valio Oy",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Alma / Valio Gefilus", "country": "Eesti / Soome" },
+      { "level": "Eesti tootja", "name": "Valio Eesti AS", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Valio Oy (Soome piimatootjate ühistud)", "country": "Soome" }
+    ],
+    "source": "Äriregister & Valio Oy",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Kasutab Eesti piima ja tehaseid, kuid ettevõtte omanik on Soome piimaühistute kontsern Valio Oy."
+  },
+  {
+    "id": "farmi-piimatooted",
+    "name": "Farmi piim, kohupiim, jogurtid ja skyr",
+    "brand": "Farmi",
+    "category": "Piimatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Jõhvis) Eesti piimast, Eesti kapitalil kontsern.",
+    "parentCompany": "Maag Grupp AS",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Farmi", "country": "Eesti" },
+      { "level": "Tootja", "name": "Nordic Milk OÜ / Farmi Piimatööstus", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Maag Grupp AS (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti omanikele kuuluva Maag Grupi piimabränd, mis toodab Eestis kohalikust toorpiimast."
+  },
+  {
+    "id": "tere-piimatooted",
+    "name": "Tere piim, keefir, kohukesed ja või",
+    "brand": "Tere",
+    "category": "Piimatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Põlvas ja Viljandis), kuulub Eesti kapitalile.",
+    "parentCompany": "Maag Grupp AS",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Tere / Emma", "country": "Eesti" },
+      { "level": "Tootja", "name": "Tere AS (Nordic Milk)", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Maag Grupp AS (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Üks tuntumaid Eesti piimabrände — kuulub kodumaisele Maag Grupile."
+  },
+  {
+    "id": "nopri-talumeierei",
+    "name": "Nopri talupiim, juustud ja kohupiimakreemid",
+    "brand": "Nopri",
+    "category": "Piimatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Võrumaal (Kärinä külas) oma talu piimast.",
+    "parentCompany": "Nopri Talumeierei OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Nopri Talumeierei", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Nopri Talumeierei OÜ (Eesti pereettevõte)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "100% Eesti pereettevõte Võrumaal, kus kogu ahel laudast pakendini on kohalik."
+  },
+  {
+    "id": "epiim-juust-voi",
+    "name": "E-Piim juustud ja või",
+    "brand": "E-Piim",
+    "category": "Piimatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Paide ja Põltsamaa meiereid), kuulub Eesti põllumeeste ühistule.",
+    "parentCompany": "SCE E-Piim (Eesti ja Läti piimafarmerite ühistu)",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "E-Piim", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "E-Piim Tootmine AS / SCE E-Piim (enamus Eesti farmerid)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Kohalike piimatootjate ühistule kuuluv juustu- ja võitootja."
+  },
+  {
+    "id": "coca-cola-joogid",
+    "name": "Coca-Cola, Fanta, Sprite, Fuze Tea",
+    "brand": "Coca-Cola",
+    "category": "Joogid ja vesi",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "USA",
+    "producedInEstonia": false,
+    "productionNote": "Toodetud peamiselt Poolas ja Leedus (Coca-Cola HBC).",
+    "parentCompany": "The Coca-Cola Company",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Coca-Cola / Fanta / Sprite / Neptunas", "country": "USA" },
+      { "level": "Emaettevõte", "name": "The Coca-Cola Company (NYSE: KO)", "country": "USA" },
+      { "level": "Suurimad varahaldusfondid", "name": "Berkshire Hathaway, The Vanguard Group, BlackRock, State Street", "country": "USA (globaalsed fondid)" }
+    ],
+    "source": "SEC avalikud aruanded",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Maailma suurim karastusjookide korporatsioon, mille suurimad omanikud on globaalsed investeerimis- ja varahaldusfirmad."
+  },
+  {
+    "id": "varska-originaal",
+    "name": "Värska Originaal mineraalvesi ja joogid",
+    "brand": "Värska Vesi",
+    "category": "Joogid ja vesi",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Villitud Eestis (Setomaal, Värskas), 100% Eesti kapital.",
+    "parentCompany": "AS Värska Vesi",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Värska Originaal / Värska Naturaal", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "AS Värska Vesi (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Kodumaine mineraalvee- ja joogitootja Setomaal, 100% Eesti omanikega."
+  },
+  {
+    "id": "kadarbiku-mahlad",
+    "name": "Kadarbiku smuutid ja värsked mahlad",
+    "brand": "Kadarbiku",
+    "category": "Joogid ja vesi",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Harjumaal, Ääsmäel), Eesti pereettevõte.",
+    "parentCompany": "Kadarbiku Köögivili OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Kadarbiku", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Kadarbiku Köögivili OÜ (Eesti pereettevõte)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "100% Eesti pereettevõte, mis toodab mahlasid, smuutisid ja köögiviljatooteid."
+  },
+  {
+    "id": "a-le-coq-joogid",
+    "name": "A. Le Coq joogid, limonaadid ja õlled",
+    "brand": "A. Le Coq",
+    "category": "Joogid ja vesi",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Tartus), kuid ettevõte kuulub Soome börsifirmale Olvi Oyj.",
+    "parentCompany": "Olvi Oyj",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "A. Le Coq / Aura / Traditsiooniline Limonaad", "country": "Eesti" },
+      { "level": "Eesti tootja", "name": "AS A. Le Coq", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Olvi Oyj (Helsingi börs)", "country": "Soome" }
+    ],
+    "source": "Äriregister & Olvi Oyj",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Tartus tegutsev ajalooline joogitootja, mille omanik on Soome kontsern Olvi Oyj."
+  },
+  {
+    "id": "fazer-leib-sai",
+    "name": "Fazer leivad, saiad ja röstsaiad",
+    "brand": "Fazer",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": false,
+    "productionNote": "Suur osa toodetest küpsetatakse Lätis (Ogre) või Soomes, osa kohapeal.",
+    "parentCompany": "Oy Karl Fazer Ab",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Fazer (Must leib, Kodusai jt)", "country": "Soome" },
+      { "level": "Emaettevõte", "name": "Oy Karl Fazer Ab (Soome pereettevõte)", "country": "Soome" }
+    ],
+    "source": "Fazer Group aastaaruanne",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Soome suurim pagari- ja maiustustekontsern, kuulub Soome erakapitalile."
+  },
+  {
+    "id": "eesti-pagar",
+    "name": "Eesti Pagar leivad, saiad ja küpsetised",
+    "brand": "Eesti Pagar",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Küpsetatud Eestis (Paides), 100% Eesti kapital.",
+    "parentCompany": "AS Eesti Pagar",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Eesti Pagar (Rehe, Pealinna, Perenaise)", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "AS Eesti Pagar (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti suurim kodumaisel kapitalil põhinev pagaritööstus."
+  },
+  {
+    "id": "muhu-pagarid",
+    "name": "Muhu Leivad",
+    "brand": "Muhu Pagarid",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Küpsetatud Eestis väikestes pagarikodades, 100% Eesti omanikud.",
+    "parentCompany": "Muhu Pagarid OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Muhu Pagarid", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Muhu Pagarid OÜ (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "100% Eesti kapitalil põhinev käsitööleiva tootja."
+  },
+  {
+    "id": "lays-kropsud",
+    "name": "Lay's kartulikrõpsud / Doritos / Pepsi",
+    "brand": "Lay's",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "USA",
+    "producedInEstonia": false,
+    "productionNote": "Toodetud välismaal (peamiselt Poolas).",
+    "parentCompany": "PepsiCo Inc.",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Lay's / Doritos / Cheetos", "country": "USA" },
+      { "level": "Emaettevõte", "name": "PepsiCo Inc. (NASDAQ: PEP)", "country": "USA" },
+      { "level": "Suurimad varahaldusfondid", "name": "The Vanguard Group, BlackRock, State Street Corp.", "country": "USA (globaalsed fondid)" }
+    ],
+    "source": "SEC avalikud aruanded",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "USA börsikorporatsiooni PepsiCo snäkibränd, mille suurimad osanikud on globaalsed varahaldusfondid."
+  },
+  {
+    "id": "balsnack-kropsud",
+    "name": "Balsnack kartulivahvlid, Texas popkorn ja Piraat krõpsud",
+    "brand": "Balsnack",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Ääsmäel, Harjumaal), 100% Eesti pereettevõte.",
+    "parentCompany": "Balsnack International Holding AS",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Balsnack / Piraat / Grand Chips", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "Balsnack International Holding AS (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Ainuke suurem 100% Eesti omanikele kuuluv krõpsu- ja snäkitootja."
+  },
+  {
+    "id": "magnum-jaatis",
+    "name": "Magnum / Ben & Jerry's / Ingman jäätised",
+    "brand": "Magnum / Ingman",
+    "category": "Jäätis",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Suurbritannia / Holland",
+    "producedInEstonia": false,
+    "productionNote": "Toodetud välismaal Euroopa tehastes.",
+    "parentCompany": "Unilever / The Magnum Ice Cream Co.",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Magnum / Ben & Jerry's / Ingman", "country": "Rahvusvaheline" },
+      { "level": "Emaettevõte", "name": "Unilever plc / jäätiseüksus (börsiettevõte)", "country": "Suurbritannia / Holland" },
+      { "level": "Suurimad varahaldusfondid", "name": "BlackRock, The Vanguard Group, Wellington Management", "country": "Globaalsed fondid" }
+    ],
+    "source": "Unilever avalikud aktsionäride andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Globaalse tarbekaubakontserni jäätisebrändid, mille suurimad omanikud on rahvusvahelised varahaldusfondid."
+  },
+  {
+    "id": "balbiino-jaatis",
+    "name": "Balbiino, Vanilla Ninja ja Onu Eskimo jäätised",
+    "brand": "Balbiino",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Tallinnas) kodumaisest koorest, 100% Eesti kapital.",
+    "parentCompany": "NG Investeeringud OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Balbiino / Onu Eskimo / Vanilla Ninja", "country": "Eesti" },
+      { "level": "Tootja", "name": "AS Balbiino", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "NG Investeeringud OÜ (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti kapitalil põhinev jäätisetootja — kuulub kodumaisele investeerimisgrupile NG Investeeringud."
+  },
+  {
+    "id": "la-muu-jaatis",
+    "name": "La Muu ökojäätised",
+    "brand": "La Muu",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Valmistatud Eestis (Telliskivis), Eesti erakapital.",
+    "parentCompany": "La Muu AS",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "La Muu", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "La Muu AS (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti esimene ökojäätisetootja, täielikult kohaliku kapitaliga."
+  },
+  {
+    "id": "poltsamaa-hoidised",
+    "name": "Põltsamaa mahlad, supid, moosid ja ketšupid",
+    "brand": "Põltsamaa / Felix",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": true,
+    "productionNote": "Osa tooteid valmistatakse Eestis (Põltsamaal), kuid omanik on Norra kontsern Orkla ASA.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Põltsamaa / Felix", "country": "Eesti / Rootsi" },
+      { "level": "Eesti ettevõte", "name": "Orkla Eesti AS", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Orkla ASA (Oslo börs)", "country": "Norra" }
+    ],
+    "source": "Äriregister & Orkla ASA",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Tuntud Eesti juurtega bränd, kuid kuulub Norra börsikontsernile Orkla ASA."
+  },
+  {
+    "id": "salvest-hoidised",
+    "name": "Salvest supid, Põnn lastetoidud, Meie Mari moosid",
+    "brand": "Salvest",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Tartus), 100% Eesti kapital.",
+    "parentCompany": "AS Salvest",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Salvest / Põnn / Meie Mari / Smushie", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "AS Salvest (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Üks vanimaid ja suurimaid 100% Eesti omanikele kuuluvaid toiduainetööstusi Tartus."
+  },
+  {
+    "id": "rakvere-noo-liha-noo",
+    "name": "Nõo Lihatööstus vorstid, singid ja grill-lihad",
+    "brand": "Nõo Lihatööstus",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Nõos, Tartumaal), 100% Eesti pereettevõte.",
+    "parentCompany": "AS Nõo Lihatööstus",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Nõo Lihatööstus", "country": "Eesti" },
+      { "level": "Tootja ja omanik", "name": "AS Nõo Lihatööstus (Eesti pereettevõte)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Suurim 100% Eesti erakapitalil põhinev pere-lihatööstus."
+  },
+  {
+    "id": "rakvere-tallegg",
+    "name": "Rakvere ja Tallegg lihatooted",
+    "brand": "Rakvere / Tallegg",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis; alates 2023. aastast taas 100% Eesti omanike (Maag Grupp) käes.",
+    "parentCompany": "Maag Grupp AS",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Rakvere / Tallegg", "country": "Eesti" },
+      { "level": "Tootja", "name": "Maag Eesti AS (end. HKScan Estonia)", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Maag Grupp AS (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister (omandatud 2023)",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Kuulus pikalt Soome HKScanile, kuid 2023. aastal ostis Eesti Maag Grupp Balti äri tagasi kodumaise kapitali kätte."
+  },
+  {
+    "id": "maks-moorits-atria",
+    "name": "Maks & Moorits lihatooted",
+    "brand": "Maks & Moorits",
+    "category": "Lihatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Toodetud Eestis (Valgas), kuid omanik on Soome börsikontsern Atria Oyj.",
+    "parentCompany": "Atria Oyj",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Maks & Moorits", "country": "Eesti" },
+      { "level": "Eesti tootja", "name": "Atria Eesti AS", "country": "Eesti" },
+      { "level": "Emaettevõte", "name": "Atria Oyj (Helsingi börs)", "country": "Soome" }
+    ],
+    "source": "Äriregister & Atria Oyj",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Valgas tegutsev lihatööstus, mille omanik on Soome toidukontsern Atria Oyj."
+  },
+  {
+    "id": "nescafe-kohv",
+    "name": "Nescafé / Starbucks at Home kohvid",
+    "brand": "Nescafé",
+    "category": "Kohv",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Šveits",
+    "producedInEstonia": false,
+    "productionNote": "Toodetud välismaal.",
+    "parentCompany": "Nestlé S.A.",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Nescafé / Nespresso / KitKat", "country": "Šveits" },
+      { "level": "Emaettevõte", "name": "Nestlé S.A. (Šveitsi börs)", "country": "Šveits" },
+      { "level": "Suurimad varahaldusfondid", "name": "BlackRock, The Vanguard Group, Norges Bank Investment Management", "country": "Globaalsed fondid" }
+    ],
+    "source": "Nestlé S.A. aastaaruanne",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Maailma suurim toidukorporatsioon, mille omanikeringis domineerivad suured rahvusvahelised varahaldusfondid."
+  },
+  {
+    "id": "coffee-people-kohv",
+    "name": "Coffee People erikohvid",
+    "brand": "Coffee People",
+    "category": "Kohv",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Röstitud ja pakendatud Eestis (Jüris), Eesti kapital.",
+    "parentCompany": "Coffee People OÜ",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "Coffee People", "country": "Eesti" },
+      { "level": "Röstikoda ja omanik", "name": "Coffee People OÜ (Eesti erakapital)", "country": "Eesti" }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": true,
+    "summary": "Eesti kohviröstikoda, kus kogu röstimine ja lisandväärtus jääb kohalikule ettevõttele."
+  }
+]

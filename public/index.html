@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KesOmab — Kellele kuulub sinu ostukorv?</title>
+    <meta
+      name="description"
+      content="Kontrolli, kas toiduaine või bränd kuulub Eesti omanikele, väliskontsernile või globaalsetele varahaldusfondidele — ja leia kohe kohalikud Eesti alternatiivid."
+    />
+    <meta property="og:title" content="KesOmab — Kellele kuulub sinu ostukorv?" />
+    <meta
+      property="og:description"
+      content="Vaata toote tegelikku omanikuahelat ja leia samas kategoorias 100% Eesti omanikega alternatiivid."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="KesOmab avaleht">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span class="brand-text">
+            <strong>KesOmab</strong>
+            <small>Toodete omanikud &amp; Eesti alternatiivid</small>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <span id="ai-status-pill" class="status-pill" title="AI otsingu olek">Kohalik andmebaas</span>
+          <button type="button" id="open-add-btn" class="btn btn--primary">+ Lisa / otsi toodet</button>
+          <button type="button" id="open-settings-btn" class="btn btn--icon" aria-label="AI seaded" title="AI seaded">⚙</button>
+          <button type="button" id="theme-toggle-btn" class="btn btn--icon" aria-label="Vaheta teemat" title="Vaheta heledat ja tumedat teemat">◐</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <p class="eyebrow">Teadlik tarbija · Avalikud registriandmed</p>
+            <h1>Kellele kuulub <span>sinu ostukorv</span>?</h1>
+            <p class="hero-lead">
+              Sisesta toote või brändi nimi — näed kohe, kas raha jääb Eesti omanikele, läheb väliskontsernile või globaalsetele varahaldusfondidele, ning saad samas kategoorias kohalikud alternatiivid.
+            </p>
+          </div>
+
+          <div class="controls-panel">
+            <form id="quick-search-form" class="search-row">
+              <div class="search-field">
+                <input
+                  type="search"
+                  id="search-input"
+                  placeholder="Otsi toodet, brändi või triipkoodi (nt Kalev, Alma, Coca-Cola, Lay's, Farmi)..."
+                  aria-label="Otsi toodet või brändi"
+                />
+              </div>
+
+              <select id="category-filter" aria-label="Filtreeri kategooria järgi">
+                <option value="all">Kõik kategooriad</option>
+              </select>
+
+              <button type="submit" id="ai-lookup-btn" class="btn btn--primary">Otsi / kontrolli</button>
+            </form>
+
+            <div class="filter-bar">
+              <span class="filter-label">Omaniku päritolu:</span>
+              <div id="ownership-chips" class="chips" role="group" aria-label="Filtreeri omaniku järgi">
+                <!-- JS -->
+              </div>
+            </div>
+          </div>
+
+          <div id="stats-strip" class="stats-strip"></div>
+        </div>
+      </section>
+
+      <section class="feed-section">
+        <div class="container">
+          <div class="feed-meta">
+            <p id="results-count" class="results-count">Laadin tooteid...</p>
+            <div class="legend">
+              <span class="legend-item"><i class="dot dot--ee"></i> Eesti omanik</span>
+              <span class="legend-item"><i class="dot dot--corp"></i> Väliskontsern</span>
+              <span class="legend-item"><i class="dot dot--fund"></i> Börsifirma / varahaldusfondid</span>
+            </div>
+          </div>
+
+          <div id="products-grid" class="products-grid" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          <strong>Läbipaistvus:</strong> Omandiinfo põhineb avalikel registritel (Eesti Äriregister, ettevõtete aastaaruanded, börsiteated). Eristame alati <em>omaniku päritolu</em> ja <em>tootmiskohta</em> — ka välisomaniku tehas Eestis annab kohalikele tööd. Kui mõni ettevõte on omanikku vahetanud, kasuta nuppu „Teata veast“.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Toote detailvaate modal -->
+    <dialog id="product-detail-dialog" class="modal modal--wide" aria-labelledby="detail-title">
+      <div class="modal-header">
+        <div>
+          <div id="detail-badges" class="card-badges"></div>
+          <h2 id="detail-title"></h2>
+          <p id="detail-meta" class="detail-meta"></p>
+        </div>
+        <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
+      </div>
+      <div id="detail-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <div id="detail-footer-left" class="detail-meta"></div>
+        <div class="modal-footer-right">
+          <button type="button" id="copy-link-btn" class="btn btn--ghost">Kopeeri link</button>
+          <button type="button" id="report-error-btn" class="btn btn--ghost">Teata veast</button>
+          <button type="button" class="btn btn--primary" data-close-modal>Sulge</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Uue toote lisamise / AI kontrolli modal -->
+    <dialog id="add-dialog" class="modal" aria-labelledby="add-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="add-title">Kontrolli uut toodet või lisa andmebaasi</h2>
+          <p class="modal-subtitle">Otsi toodet nime/triipkoodi järgi AI abil või lisa ise uus Eesti või välismaine toode.</p>
+        </div>
+        <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab is-active" data-tab="ai" role="tab">AI + Triipkoodi otsing</button>
+          <button type="button" class="tab" data-tab="manual" role="tab">Lisa käsitsi</button>
+        </div>
+
+        <form id="ai-search-form" class="form-stack">
+          <label for="ai-query-input">Toote nimi, bränd või triipkood (EAN)</label>
+          <input type="text" id="ai-query-input" placeholder="nt Paulig, Pringles, Saaremaa juust või 4740036000017" required />
+          <div id="ai-search-notice" class="notice-box"></div>
+          <div id="ai-search-error" class="error-box" hidden></div>
+          <div class="modal-footer modal-footer--inline">
+            <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+            <button type="submit" id="ai-search-submit" class="btn btn--primary">Kontrolli ja lisa lehele</button>
+          </div>
+        </form>
+
+        <form id="manual-add-form" class="form-stack" hidden>
+          <div class="form-row-2">
+            <div>
+              <label for="m-name">Toote nimetus</label>
+              <input type="text" id="m-name" placeholder="nt Pajumäe mahejogurt" required />
+            </div>
+            <div>
+              <label for="m-brand">Bränd</label>
+              <input type="text" id="m-brand" placeholder="nt Pajumäe Talu" required />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div>
+              <label for="m-category">Kategooria</label>
+              <select id="m-category"></select>
+            </div>
+            <div>
+              <label for="m-type">Omaniku tüüp</label>
+              <select id="m-type">
+                <option value="estonian">Eesti omanik (kodumaine kapital)</option>
+                <option value="foreign_corp">Välisriigi ettevõte / kontsern</option>
+                <option value="asset_managers">Börsikorporatsioon / varahaldusfondid</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div>
+              <label for="m-parent">Emaettevõte / tootja</label>
+              <input type="text" id="m-parent" placeholder="nt Pajumäe Talu OÜ" required />
+            </div>
+            <div>
+              <label for="m-country">Omaniku riik</label>
+              <input type="text" id="m-country" value="Eesti" required />
+            </div>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="m-produced-ee" checked />
+            <span>Toodetakse Eestis</span>
+          </label>
+          <div>
+            <label for="m-summary">Lühikirjeldus</label>
+            <textarea id="m-summary" rows="2" placeholder="Lühike faktiline kirjeldus tootjast ja omandist..."></textarea>
+          </div>
+          <div id="manual-error" class="error-box" hidden></div>
+          <div class="modal-footer modal-footer--inline">
+            <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+            <button type="submit" class="btn btn--primary">Salvesta toode</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Veateate modal -->
+    <dialog id="report-dialog" class="modal modal--narrow" aria-labelledby="report-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="report-title">Teata muutunud omanikust või veast</h2>
+          <p id="report-product-label" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
+      </div>
+      <form id="report-form" class="modal-body form-stack">
+        <label for="report-message">Mis info vajab uuendamist?</label>
+        <textarea id="report-message" rows="3" required minlength="8" placeholder="nt Ettevõtte omanik muutus 2026. aastal..."></textarea>
+        <label for="report-source">Allika link (valikuline)</label>
+        <input type="url" id="report-source" placeholder="https://ariregister.rik.ee/..." />
+        <div id="report-error" class="error-box" hidden></div>
+        <div class="modal-footer modal-footer--inline">
+          <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+          <button type="submit" class="btn btn--primary">Saada parandus</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Seaded modal -->
+    <dialog id="settings-dialog" class="modal modal--narrow" aria-labelledby="settings-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="settings-title">AI-otsingu seaded</h2>
+          <p class="modal-subtitle">Lisa Gemini API võti, et kontrollida andmebaasis puuduvaid brände ja triipkoode.</p>
+        </div>
+        <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
+      </div>
+      <form id="settings-form" class="modal-body form-stack">
+        <div id="server-key-notice" class="notice-box" hidden>
+          Serveril on <code>GEMINI_API_KEY</code> juba seadistatud — AI-otsing töötab automaatselt!
+        </div>
+        <label for="gemini-key-input">Gemini API võti (valikuline)</label>
+        <input type="password" id="gemini-key-input" placeholder="AIza..." autocomplete="off" />
+        <div class="modal-footer modal-footer--inline">
+          <button type="button" id="clear-key-btn" class="btn btn--ghost">Eemalda võti</button>
+          <button type="submit" class="btn btn--primary">Salvesta</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
