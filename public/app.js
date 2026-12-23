@@ -544,6 +544,50 @@ function bindEvents() {
     }
   });
 
+  document.getElementById('bulk-all-categories-btn').addEventListener('click', async () => {
+    const errBox = document.getElementById('bulk-error');
+    const allBtn = document.getElementById('bulk-all-categories-btn');
+    const subBtn = document.getElementById('bulk-submit');
+    errBox.hidden = true;
+    allBtn.disabled = true;
+    subBtn.disabled = true;
+
+    const cats = state.categories.filter((c) => c !== 'Muu');
+    let totalAdded = 0;
+
+    try {
+      for (let i = 0; i < cats.length; i++) {
+        const cat = cats[i];
+        allBtn.textContent = `Täidan ${i + 1}/${cats.length}: ${cat}...`;
+        const res = await fetch('/api/bulk-generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            category: cat,
+            count: 6,
+            topic: `Tuntud Eestis müüdavad ${cat.toLowerCase()} (nii kohalikud kui välismaised)`,
+            apiKey: state.userGeminiKey || undefined,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `Viga kategoorias ${cat}`);
+        state.products = [...data.added, ...state.products];
+        totalAdded += data.count;
+        renderStats();
+        renderProducts();
+      }
+      addDialog.close();
+      showToast(`Valmis! Lisati kokku ${totalAdded} uut toodet kõigisse kategooriatesse.`);
+    } catch (err) {
+      errBox.textContent = err.message;
+      errBox.hidden = false;
+    } finally {
+      allBtn.disabled = false;
+      subBtn.disabled = false;
+      allBtn.textContent = 'Täida kõik 9 kategooriat korraga';
+    }
+  });
+
   document.getElementById('manual-add-form').addEventListener('submit', async (e) => {
     e.preventDefault();
     const errBox = document.getElementById('manual-error');
