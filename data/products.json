@@ -1,5 +1,1533 @@
 [
   {
+    "id": "prod-1798016652123-1",
+    "name": "Löfbergs Lila kohv",
+    "brand": "Löfbergs",
+    "website": "lofbergs.ee",
+    "category": "Kohv",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Rootsi",
+    "producedInEstonia": false,
+    "productionNote": "Kohvi röst- ja pakendamistehas asub Rootsis Karlstadis.",
+    "parentCompany": "AB Löfbergs",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Löfbergs",
+        "country": "Rootsi"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "AB Löfbergs",
+        "country": "Rootsi"
+      }
+    ],
+    "source": "Ettevõtte ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Löfbergs on pika ajalooga Rootsi pereettevõte, mille tooted on laialdaselt esindatud ka Eesti suuremates kauplustes."
+  },
+  {
+    "id": "prod-1798016652123-2",
+    "name": "Lavazza kohvioad ja jahvatatud kohv",
+    "brand": "Lavazza",
+    "website": "lavazza.com",
+    "category": "Kohv",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Itaalia",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse peamiselt Itaalias ja Prantsusmaal asuvates tehastes.",
+    "parentCompany": "Luigi Lavazza S.p.A.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Lavazza",
+        "country": "Itaalia"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Luigi Lavazza S.p.A.",
+        "country": "Itaalia"
+      }
+    ],
+    "source": "Lavazza ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Lavazza on Itaalia pereettevõte ning üks maailma tuntumatest kohvibrändidest, mida müüakse kõikjal Eesti jaekaubanduses."
+  },
+  {
+    "id": "prod-1798016652123-3",
+    "name": "Tee ja Kohv AS tooted / Gourmet Coffee bränd",
+    "brand": "Gourmet Coffee",
+    "website": "gourmetcoffee.ee",
+    "category": "Kohv",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Kohvi röstimine toimub Eestis kohapeal.",
+    "parentCompany": "AS Tee ja Kohv",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Gourmet Coffee",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "AS Tee ja Kohv",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister ja ettevõtte koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Gourmet Coffee on Eesti kapitalil põhinev kohvibränd ja kohvikute kett, mis pakub Eestis röstitud erikohvisid."
+  },
+  {
+    "id": "prod-1798016652123-4",
+    "name": "Douwe Egberts kohv",
+    "brand": "Douwe Egberts",
+    "website": "douweegberts.com",
+    "category": "Kohv",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse JDE kontserni tehastes Euroopas.",
+    "parentCompany": "JDE Peet's",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Douwe Egberts",
+        "country": "Madalmaad"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "JDE Peet's N.V.",
+        "country": "Madalmaad"
+      },
+      {
+        "level": "Suuromanik",
+        "name": "JAB Holding Company",
+        "country": "Luxembourg"
+      }
+    ],
+    "source": "JDE Peet's avalikud andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Traditsiooniline Hollandi päritolu kohvibränd, mis kuulub tänapäeval rahvusvahelisse kontserni JDE Peet's."
+  },
+  {
+    "id": "prod-1798016652123-5",
+    "name": "Kanes Coffee tooted",
+    "brand": "Kanes Coffee",
+    "website": "kanes.ee",
+    "category": "Kohv",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Röstitakse Eestis.",
+    "parentCompany": "Kanes Coffee OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Kanes Coffee",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Kanes Coffee OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Kanes Coffee on Eesti ettevõte, mis tegeleb kohvi maaletoomise, röstimise ja hulgimüügiga kodumaisele turule."
+  },
+  {
+    "id": "prod-1798016648201-0",
+    "name": "Tarplani majonees",
+    "brand": "Tarplan",
+    "website": "tarplan.ee",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Tartus, Eestis.",
+    "parentCompany": "OÜ Tarplan-P",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Tarplan",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "OÜ Tarplan-P",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister ja ettevõtte koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Tarplan on pikaajalise traditsiooniga kodumaine kastmete ja majoneeside tootja, mis kuulub täielikult Eesti investoritele."
+  },
+  {
+    "id": "prod-1798016648201-1",
+    "name": "Hesburger majoneesid ja kastmed",
+    "brand": "Hesburger",
+    "website": "hesburger.ee",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Soomes Kaarina tehases.",
+    "parentCompany": "Sigillum Oy",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Hesburger",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Sigillum Oy",
+        "country": "Soome"
+      }
+    ],
+    "source": "Ettevõtte ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Eesti kauplustes ja kiirtoidurestoranides tuntud Hesburgeri kastmed on soome pereettevõtte omanduses olev tootesari."
+  },
+  {
+    "id": "prod-1798016648201-2",
+    "name": "Santa Maria maitseained ja kastmed",
+    "brand": "Santa Maria",
+    "website": "santamariaworld.com",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse peamiselt Rootsis ja teistes Euroopa riikides asuvates tehastes.",
+    "parentCompany": "Paulig AB",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Santa Maria",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Paulig AB",
+        "country": "Soome"
+      }
+    ],
+    "source": "Paulig grupi koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Santa Maria on Baltimaade ja Põhjamaade üks tuntumaid Tex-Mex ja Aasia toitude kastmete ning vürtside brände, mis kuulub Soome Paulig kontsernile."
+  },
+  {
+    "id": "prod-1798016648201-3",
+    "name": "Calvé kastmed",
+    "brand": "Calvé",
+    "website": "unilever.com",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Suurbritannia / Holland",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse mitmes Unileveri tehases Euroopas.",
+    "parentCompany": "Unilever PLC",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Calvé",
+        "country": "Holland"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Unilever PLC",
+        "country": "Suurbritannia"
+      }
+    ],
+    "source": "Unileveri ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Calvé on ülemaailmselt tuntud ketsupite, sinepite ja majoneeside bränd, mida turustab rahvusvaheline hiid Unilever."
+  },
+  {
+    "id": "prod-1798016648201-4",
+    "name": "Spilva hoidised ja kastmed",
+    "brand": "Spilva",
+    "website": "spilva.lv",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse peamiselt Lätis, Spilva tehases.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Spilva",
+        "country": "Läti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Orkla ASA",
+        "country": "Norra"
+      }
+    ],
+    "source": "Orkla Eesti ja Orkla ASA avalikud andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Spilva on Läti juhtiv toiduainete tootja, kes on tuntud oma mooside, kastmete ja kurkide poolest ning kuulub Norra kontsernile Orkla."
+  },
+  {
+    "id": "prod-1798016648201-5",
+    "name": "Must Mustikas moosid",
+    "brand": "Must Mustikas",
+    "website": "mustmustikas.ee",
+    "category": "Hoidised ja kastmed",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Eestis kohalikust toorainest.",
+    "parentCompany": "OÜ Must Mustikas",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Must Mustikas",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "OÜ Must Mustikas",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Must Mustikas on kodumaine väiketootja, kes valmistab käsitööna marjamoose ja hoidiseid Eesti marjadest."
+  },
+  {
+    "id": "prod-1798016644252-0",
+    "name": "Eriti Rammus",
+    "brand": "Eriti Rammus",
+    "website": "balbiino.ee",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Balbiino jäätisetehases Tallinnas, Eestis.",
+    "parentCompany": "AS Balbiino",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Eriti Rammus",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "AS Balbiino",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Balbiino koduleht ja Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Eriti Rammus on üks Eesti tuntumaid ja populaarsemaid koorejäätiste brände, mis kuulub kodumaisele jäätisetootjale Balbiino."
+  },
+  {
+    "id": "prod-1798016644252-1",
+    "name": "Vana Toomas",
+    "brand": "Vana Toomas",
+    "website": "premia.ee",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Premia Tallinna Külmhoones, Eestis.",
+    "parentCompany": "Premia TK Hoidise AS",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Vana Toomas",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Premia TK Hoidise AS",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Premia koduleht ja Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Vana Toomas on traditsiooniline ja pika ajalooga Eesti jäätisesort, mida toodab ja turustab juhtiv kodumaine külmutatud toitude tootja Premia."
+  },
+  {
+    "id": "prod-1798016644252-2",
+    "name": "Estonia",
+    "brand": "Estonia",
+    "website": "premia.ee",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Premia Tallinna Külmhoones, Eestis.",
+    "parentCompany": "Premia TK Hoidise AS",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Estonia",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Premia TK Hoidise AS",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Premia koduleht ja Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Estonia on klassikaline Eesti vahvlitopsis pakutav jäätis, mille retseptid ja tootmine on kohalikel tarbijatel aastakümneid hästi teada."
+  },
+  {
+    "id": "prod-1798016644252-3",
+    "name": "Regatt",
+    "brand": "Regatt",
+    "website": "balbiino.ee",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Balbiino jäätisetehases Tallinnas, Eestis.",
+    "parentCompany": "AS Balbiino",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Regatt",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "AS Balbiino",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Balbiino koduleht ja Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Regatt on legendaarne Eesti plombiirijäätis, mis toodi turule 1980. aasta Moskva olümpiamängude purjeregatiks ja on siiani tarbijate seas väga armastatud."
+  },
+  {
+    "id": "prod-1798016644252-4",
+    "name": "Ingman",
+    "brand": "Ingman",
+    "website": "unilever.com",
+    "category": "Jäätis",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Suurbritannia",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse peamiselt Soomes ja teistes Unileveri tehastes.",
+    "parentCompany": "Unilever",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Ingman",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Unilever",
+        "country": "Suurbritannia"
+      }
+    ],
+    "source": "Unilever ametlik koduleht ja tooteinfod",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Ingman on Põhjamaades tuntud jäätisebränd, mis kuulub globaalsele tarbekaupade hiiglasele Unileverile."
+  },
+  {
+    "id": "prod-1798016644252-5",
+    "name": "Vanilla Ninja",
+    "brand": "Vanilla Ninja",
+    "website": "premia.ee",
+    "category": "Jäätis",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Premia Tallinna Külmhoones, Eestis.",
+    "parentCompany": "Premia TK Hoidise AS",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Vanilla Ninja",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Premia TK Hoidise AS",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Premia koduleht ja Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Vanilla Ninja on Eestis loodud populaarne pulgajäätis, mis sai nime samanimelise rahvusvaheliselt tuntud Eesti ansambli järgi."
+  },
+  {
+    "id": "prod-1798016640533-0",
+    "name": "Estrella krõpsud",
+    "brand": "Estrella",
+    "website": "estrella.ee",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": false,
+    "productionNote": "Tooted valmistatakse peamiselt Läti ja teiste Euroopa riikide tehastes.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Estrella",
+        "country": "Norra"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Orkla ASA",
+        "country": "Norra"
+      }
+    ],
+    "source": "Orkla ametlik veebileht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Estrella on tuntud snäki- ja kartulikrõpsude bränd Baltikumis ja Skandinaavias, mis kuulub Norra suurkontsernile Orkla."
+  },
+  {
+    "id": "prod-1798016640533-1",
+    "name": "Taffel krõpsud ja snäkid",
+    "brand": "Taffel",
+    "website": "taffel.ee",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": false,
+    "productionNote": "Taffeli snäkke toodetakse Soome ja teiste Põhjamaade kontserni tehastes.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Taffel",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Orkla ASA",
+        "country": "Norra"
+      }
+    ],
+    "source": "Orkla Eesti ja Orkla ASA avalikud andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Taffel on üks tuntumaid krõpsu- ja suupistete brände Eestis, mille omanikuks on Norra toiduainetetööstuse hiid Orkla."
+  },
+  {
+    "id": "prod-1798016640533-2",
+    "name": "Pringles kartulikrõpsud",
+    "brand": "Pringles",
+    "website": "pringles.com",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Pringlesi krõpse toodetakse suurtes tehastes üle maailma, sealhulgas Euroopas (nt Belgias ja Poolas).",
+    "parentCompany": "Kellanova",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Pringles",
+        "country": "Ameerika Ühendriigid"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Kellanova",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "Kellanova investorinfo ja koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Pringles on globaalselt tuntud tuubides müüdav kartulipõhine snäkk, mida haldab USA börsiettevõte Kellanova."
+  },
+  {
+    "id": "prod-1798016640533-3",
+    "name": "Chio krõpsud",
+    "brand": "Chio",
+    "website": "chio.com",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Saksamaa",
+    "producedInEstonia": false,
+    "productionNote": "Chio tooteid valmistatakse peamiselt Saksamaal ja teistes Intersnack kontserni tehastes Euroopas.",
+    "parentCompany": "Intersnack Group",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Chio",
+        "country": "Saksamaa"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Intersnack Group",
+        "country": "Saksamaa"
+      }
+    ],
+    "source": "Intersnack Group koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Chio on Saksamaalt pärit rahvusvaheline snäkibränd, mis pakub laias valikus kartulikrõpse ja teisi suupisteid."
+  },
+  {
+    "id": "prod-1798016640533-4",
+    "name": "Adelina maisikrõpsud ja snäkid",
+    "brand": "Adelina",
+    "website": "adelina.ee",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Tooteid pakendatakse ja arendatakse Eestis kohaliku ettevõtte poolt.",
+    "parentCompany": "Dcc Grupp OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Adelina",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Dcc Grupp OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister ja tooteinfod",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Adelina on Eesti turul tuntud kohalik snäkke ja suupisteid pakkuv bränd, mida haldab Eesti kapitalile kuuluv ettevõte."
+  },
+  {
+    "id": "prod-1798016640533-5",
+    "name": "Doritos maisikrõpsud",
+    "brand": "Doritos",
+    "website": "doritos.com",
+    "category": "Snäkid ja krõpsud",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Doritos maisikrõpse toodetakse mitmetes PepsiCo suurtes tehastes Euroopas.",
+    "parentCompany": "PepsiCo, Inc.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Doritos",
+        "country": "Ameerika Ühendriigid"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "PepsiCo, Inc.",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "PepsiCo ametlik koduleht ja globaalsed turuplatsid",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Doritos on maailmakuulus maisikrõpsude bränd, mis kuulub USA rahvusvahelisele toidu- ja joogikontsernile PepsiCo."
+  },
+  {
+    "id": "prod-1798016636546-0",
+    "name": "Atria",
+    "brand": "Atria",
+    "website": "atria.ee",
+    "category": "Lihatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Tooted valmistatakse Valgas asuvas Atria Eesti tootmiskompleksis.",
+    "parentCompany": "Atria Oyj",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Atria",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Atria Oyj",
+        "country": "Soome"
+      }
+    ],
+    "source": "Atria Eesti koduleht ja Helsingi börs",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Atria on üks suurimaid lihatööstusettevõtteid Eestis, mis kuulub Soome börsifirmale Atria Oyj."
+  },
+  {
+    "id": "prod-1798016636546-1",
+    "name": "Oskar Lihatööstus",
+    "brand": "Oskar",
+    "website": "oskar.ee",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Tartumaal asuvas tehases.",
+    "parentCompany": "Oskar Lihatööstus OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Oskar",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Oskar Lihatööstus OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister ja ettevõtte koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Oskar on pikaajalise kohaliku kapitaliga Eesti lihatööstusettevõte, mis pakub laia valikut lihasaadusi."
+  },
+  {
+    "id": "prod-1798016636546-2",
+    "name": "Vastse-Kuuste Lihatööstus",
+    "brand": "Vastse-Kuuste",
+    "website": "vkliha.ee",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Põlvamaal Vastse-Kuustes.",
+    "parentCompany": "Vastse-Kuuste Lihatööstus OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Vastse-Kuuste",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Vastse-Kuuste Lihatööstus OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Traditsiooniline Lõuna-Eesti lihatööstus, mis on tuntud oma kodumaiste vorstide ja suitsulihatoodete poolest."
+  },
+  {
+    "id": "prod-1798016636546-3",
+    "name": "Rannamõisa",
+    "brand": "Rannamõisa",
+    "website": "rannamoisa.ee",
+    "category": "Lihatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Linnulihatooted pakendatakse ja töödeldakse Eestis alltöövõtuna.",
+    "parentCompany": "HKScan Corporation",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Rannamõisa",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "HKScan Corporation",
+        "country": "Soome"
+      }
+    ],
+    "source": "HKScan Estonia ja ettevõtte koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Rannamõisa on spetsialiseerunud linnulihale ning kuulub Soome toidukontsernile HKScan."
+  },
+  {
+    "id": "prod-1798016636546-4",
+    "name": "Pihlaka vorstid ja lihalõigud",
+    "brand": "Pihlaka",
+    "website": "pihlaka.ee",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse kohapeal Eestis.",
+    "parentCompany": "Pihlaka OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Pihlaka",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Pihlaka OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Pihlaka on Eesti pereettevõttel põhinev bränd, mis pakub lisaks pagaritoodetele ka valikut lihatooteid."
+  },
+  {
+    "id": "prod-1798016636546-5",
+    "name": "Maag Lihatööstus",
+    "brand": "Maag",
+    "website": "maag.ee",
+    "category": "Lihatooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Eesti tootmisüksustes.",
+    "parentCompany": "Maag Grupp OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Maag",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Maag Grupp OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Maag Grupi koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Maag Grupp on suur Eesti toiduainetetööstuse kontsern, mis tegutseb tugevalt ka lihatoodete turul."
+  },
+  {
+    "id": "prod-1798016632979-0",
+    "name": "Leibur leivad ja saiad",
+    "brand": "Leibur",
+    "website": "leibur.ee",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Mehhiko",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse peamiselt Leiburi pagaritööstuses Tallinnas.",
+    "parentCompany": "Grupo Bimbo",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Leibur AS",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Bimbo Iberia",
+        "country": "Hispaania"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Grupo Bimbo",
+        "country": "Mehhiko"
+      }
+    ],
+    "source": "Ettevõtte koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Leibur on üks Eesti vanimaid ja tuntumaid pagaritööstusettevõtteid, mis kuulub tänapäeval Mehhiko rahvusvahelisse kontserni Grupo Bimbo."
+  },
+  {
+    "id": "prod-1798016632979-1",
+    "name": "Kullamaa leivad ja pagaritooted",
+    "brand": "Kullamaa Leib",
+    "website": "kullamaaleib.ee",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Läänemaal Kullamaal.",
+    "parentCompany": "OÜ Kullamaa Leib",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Kullamaa Leib",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "OÜ Kullamaa Leib",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Äriregister ja ettevõtte andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Kullamaa Leib on kodumaine väikebageri, mis pakub traditsioonilisi käsitööna valminud leibasid ja pagaritooteid."
+  },
+  {
+    "id": "prod-1798016632979-2",
+    "name": "Barilla pasta ja saiakesed",
+    "brand": "Barilla",
+    "website": "barilla.com",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Itaalia",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse peamiselt Itaalias ja teistes Euroopa Liidu riikides.",
+    "parentCompany": "Barilla G. e R. Fratelli S.p.A.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Barilla",
+        "country": "Itaalia"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Barilla G. e R. Fratelli S.p.A.",
+        "country": "Itaalia"
+      }
+    ],
+    "source": "Ettevõtte ametlik veebileht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Barilla on ülemaailmselt tuntud Itaalia pereettevõte, mille tootevalikusse kuuluvad lisaks pastale ka mitmesugused pagaritooted ja küpsised."
+  },
+  {
+    "id": "prod-1798016632979-3",
+    "name": "Vilma jahusegud ja küpsetised",
+    "brand": "Vilma",
+    "website": "orkla.ee",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Orkla Eesti tootmises Viljandis.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Vilma",
+        "country": "Eesti"
+      },
+      {
+        "level": "Vahe-emaettevõte",
+        "name": "Orkla Eesti AS",
+        "country": "Eesti"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Orkla ASA",
+        "country": "Norra"
+      }
+    ],
+    "source": "Orkla Eesti koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Vilma on traditsiooniline Eesti kaubamärk, mis on tuntud oma jahusegude ja küpsetiste poolest ning kuulub Norra kontsernile Orkla."
+  },
+  {
+    "id": "prod-1798016632979-4",
+    "name": "Mantinga külmutatud pagaritooted",
+    "brand": "Mantinga",
+    "website": "mantinga.ee",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Leedu",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Leedus asuvates tehastes.",
+    "parentCompany": "UAB Mantinga",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Mantinga",
+        "country": "Leedu"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "UAB Mantinga",
+        "country": "Leedu"
+      }
+    ],
+    "source": "Ettevõtte ametlik veebileht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Mantinga on Baltikumi üks suurimaid külmutatud pagaritoodete ja suupistete tootjaid, kelle tooteid müüakse laialdaselt Eesti kauplustes."
+  },
+  {
+    "id": "prod-1798016632979-5",
+    "name": "Pagar Võromaal tooted",
+    "brand": "Pagar Võromaal",
+    "website": "pagarvoromaal.ee",
+    "category": "Leib ja pagaritooted",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Võrumaal.",
+    "parentCompany": "AS Lõuna Pagarid",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Pagar Võromaal",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "AS Lõuna Pagarid",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Äriregister ja Lõuna Pagarite koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Pagar Võromaal on kohalikul kapitaalil põhinev bränd, mis toob tarbijateni Lõuna-Eesti traditsioonilisi pagaritooteid ja leibasid."
+  },
+  {
+    "id": "prod-1798016629041-0",
+    "name": "Saku Õlu",
+    "brand": "Saku",
+    "website": "saku.ee",
+    "category": "Joogid ja vesi",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Taani",
+    "producedInEstonia": true,
+    "productionNote": "Tooted villitakse ja toodetakse Saku õlletehases Harjumaal.",
+    "parentCompany": "Carlsberg Group",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Saku",
+        "country": "Eesti"
+      },
+      {
+        "level": "Vahe-emaettevõte",
+        "name": "Baltic Beverages Holding",
+        "country": "Rootsi"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Carlsberg Group",
+        "country": "Taani"
+      }
+    ],
+    "source": "Saku Õlletehase koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Saku on üks Eesti vanimaid ja suurimaid õlletehaseid, mis kuulub tänapäeval Taani rahvusvahelisse kontserni Carlsberg."
+  },
+  {
+    "id": "prod-1798016629041-1",
+    "name": "Saaremaa Vesi",
+    "brand": "Saaremaa Vesi",
+    "website": "saaremaavesi.ee",
+    "category": "Joogid ja vesi",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toitlustus- ja joogivesi pärineb ja villitakse Saaremaal.",
+    "parentCompany": "Saaremaa Vesi OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Saaremaa Vesi",
+        "country": "Eesti"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Saaremaa Vesi OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister ja ettevõtte koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Saaremaa Vesi on kohalik Eesti ettevõte, mis turustab Saaremaa sügavpuurkaevudest pärit looduslikku mineraalvett."
+  },
+  {
+    "id": "prod-1798016629041-2",
+    "name": "Pepsi",
+    "brand": "Pepsi",
+    "website": "pepsico.com",
+    "category": "Joogid ja vesi",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Baltikumis müüdavad Pepsi joogid toodetakse enamasti litsentsi alusel lähiregiooni tehastes.",
+    "parentCompany": "PepsiCo, Inc.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Pepsi",
+        "country": "Ameerika Ühendriigid"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "PepsiCo, Inc.",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "PepsiCo ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Pepsi on globaalselt tuntud karastusjoogibränd, mille omanik on USA börsiettevõte PepsiCo."
+  },
+  {
+    "id": "prod-1798016629041-3",
+    "name": "Häcker Pschorr ja teised importõlled (Liviko vahendusel)",
+    "brand": "Liviko",
+    "website": "liviko.ee",
+    "category": "Joogid ja vesi",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": false,
+    "productionNote": "Imporditakse välismaalt ning turustatakse AS Liviko poolt.",
+    "parentCompany": "AS Liviko",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "AS Liviko",
+        "country": "Eesti"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "NG Investeeringud OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "AS Liviko koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "AS Liviko on Eesti kapitalil põhinev alkoholitootja ja -maaletooja, mis kuulub kodumaisesse kontserni NG Investeeringud."
+  },
+  {
+    "id": "prod-1798016629041-4",
+    "name": "Red Bull",
+    "brand": "Red Bull",
+    "website": "redbull.com",
+    "category": "Joogid ja vesi",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Austria",
+    "producedInEstonia": false,
+    "productionNote": "Joogid toodetakse Austrias ja Šveitsis ning imporditakse Eestisse.",
+    "parentCompany": "Red Bull GmbH",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Red Bull",
+        "country": "Austria"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Red Bull GmbH",
+        "country": "Austria"
+      }
+    ],
+    "source": "Red Bull GmbH avalik info",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Red Bull on maailma tuntuim energiajoogibränd, mille peakorter ja tootmine asuvad Austria."
+  },
+  {
+    "id": "prod-1798016629041-5",
+    "name": "Vichy Classique",
+    "brand": "Vichy",
+    "website": "vichy.ee",
+    "category": "Joogid ja vesi",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Vichy Classique tooteid villitakse Eestis A. Le Coqi tehases Tartu, litsentsi alusel.",
+    "parentCompany": "Oy Karl Fazer Ab",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Vichy",
+        "country": "Soome"
+      },
+      {
+        "level": "Lõplik emaettevõte",
+        "name": "Oy Karl Fazer Ab",
+        "country": "Soome"
+      }
+    ],
+    "source": "A. Le Coq ja Fazer kodulehed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Vichy on Soome kontsernile Fazer kuuluv joogibränd, mille tooteid villitakse Eestis A. Le Coqi õlletehases."
+  },
+  {
+    "id": "prod-1798016625055-0",
+    "name": "Laima šokolaad",
+    "brand": "Laima",
+    "website": "laima.lv",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Norra",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Lätis, Ādaži tootmiskompleksis.",
+    "parentCompany": "Orkla ASA",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Laima",
+        "country": "Läti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Orkla ASA",
+        "country": "Norra"
+      }
+    ],
+    "source": "Orkla ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Laima on Baltimaade üks tuntumaid ja ajaloolisemaid maiustuste brände, mis kuulub Norra kontsernile Orkla."
+  },
+  {
+    "id": "prod-1798016625055-2",
+    "name": "Kinder šokolaad",
+    "brand": "Kinder",
+    "website": "kinder.com",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Itaalia",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse erinevates Ferrero tehastes Euroopas (nt Saksamaal ja Itaalias).",
+    "parentCompany": "Ferrero International S.A.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Kinder",
+        "country": "Itaalia"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Ferrero International S.A.",
+        "country": "Luksemburg"
+      }
+    ],
+    "source": "Ferrero ametlik koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Ferrero kontsernile kuuluv ülemaailmselt tuntud lastešokolaadide bränd, mida turustatakse laialdaselt ka Eesti poodides."
+  },
+  {
+    "id": "prod-1798016625055-3",
+    "name": "Marabou šokolaad",
+    "brand": "Marabou",
+    "website": "marabou.se",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Rootsis ja teistes Mondelezi tehastes.",
+    "parentCompany": "Mondelez International",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Marabou",
+        "country": "Rootsi"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Mondelez International",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "Mondelez International koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Marabou on Rootsi päritolu populaarne šokolaadibränd, mis kuulub Ameerika rahvusvahelisele toiduainete kontsernile Mondelez International."
+  },
+  {
+    "id": "prod-1798016625055-4",
+    "name": "Topsi kommid ja marmelaad",
+    "brand": "Sture",
+    "website": "sture.ee",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "estonian",
+    "ownerCountry": "Eesti",
+    "producedInEstonia": true,
+    "productionNote": "Toodetakse Eestis.",
+    "parentCompany": "Sture OÜ",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Sture",
+        "country": "Eesti"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Sture OÜ",
+        "country": "Eesti"
+      }
+    ],
+    "source": "Eesti Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Eesti kohalikul kapitalil põhinev ettevõte, mis toodab ja turustab mitmesuguseid traditsioonilisi maiustusi ja komme."
+  },
+  {
+    "id": "prod-1798016625055-5",
+    "name": "Toblerone šokolaad",
+    "brand": "Toblerone",
+    "website": "toblerone.com",
+    "category": "Maiustused ja šokolaad",
+    "ownershipType": "asset_managers",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Šveitsis ja Slovakkias.",
+    "parentCompany": "Mondelez International",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Toblerone",
+        "country": "Šveits"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Mondelez International",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "Mondelez International koduleht",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Ikooniline kolmnurkse kujuga Šveitsi šokolaadibränd, mis on tuntud üle maailma ja mida haldab Mondelez."
+  },
+  {
+    "id": "prod-1798016621386-0",
+    "name": "Valio Gefilus",
+    "brand": "Valio Gefilus",
+    "website": "valio.ee",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Tooteid valmistatakse Valio Laeva meiereis Eestis.",
+    "parentCompany": "Valio Oy",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Valio Gefilus",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Valio Oy",
+        "country": "Soome"
+      }
+    ],
+    "source": "Valio Eesti koduleht ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Valio Gefilus on Soome kontsernile kuuluva Valio Eesti poolt kohapeal toodetud tuntud funktsionaalsete piimatoodete ja jogurtite bränd."
+  },
+  {
+    "id": "prod-1798016621386-1",
+    "name": "Activia",
+    "brand": "Activia",
+    "website": "danone.com",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Prantsusmaa",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse erinevates Danone tehastes Euroopas, näiteks Poolas.",
+    "parentCompany": "Danone S.A.",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Activia",
+        "country": "Prantsusmaa"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Danone S.A.",
+        "country": "Prantsusmaa"
+      }
+    ],
+    "source": "Danone ametlik koduleht ja Eesti jaekettide tooteinfod",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Activia on rahvusvaheliselt tuntud jogurtite ja fermenteeritud piimatoodete bränd, mis kuulub Prantsuse toiduainete kontsernile Danone."
+  },
+  {
+    "id": "prod-1798016621386-2",
+    "name": "Philadelphia toorjuust",
+    "brand": "Philadelphia",
+    "website": "mondelezinternational.com",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Ameerika Ühendriigid",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Mondelēzi tehastes Euroopas.",
+    "parentCompany": "Mondelez International",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Philadelphia",
+        "country": "Ameerika Ühendriigid"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Mondelez International",
+        "country": "Ameerika Ühendriigid"
+      }
+    ],
+    "source": "Mondelez International koduleht ja tootepakendid",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Philadelphia on maailmas laialt levinud toorjuustu bränd, mida turustab Eestis rahvusvaheline toiduainete kontsern Mondelez."
+  },
+  {
+    "id": "prod-1798016621386-3",
+    "name": "President võid ja juustud",
+    "brand": "President",
+    "website": "lactalis.fr",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Prantsusmaa",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse Lactalis kontserni tehastes Prantsusmaal ja mujal Euroopas.",
+    "parentCompany": "Lactalis",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "President",
+        "country": "Prantsusmaa"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Lactalis",
+        "country": "Prantsusmaa"
+      }
+    ],
+    "source": "Lactalis koduleht ja Eesti kaupluste sortiment",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "President on Prantsusmaa piimandushiiglase Lactalise lipulaev-bränd, mille või, juustud ja koor on Eesti poodides laialdaselt esindatud."
+  },
+  {
+    "id": "prod-1798016621386-4",
+    "name": "Helluse piimatooted",
+    "brand": "Hellus",
+    "website": "valio.ee",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Soome",
+    "producedInEstonia": true,
+    "productionNote": "Valmistatakse Valio Laeva meiereis Tartumaal.",
+    "parentCompany": "Valio Oy",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Hellus",
+        "country": "Soome"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "Valio Oy",
+        "country": "Soome"
+      }
+    ],
+    "source": "Valio Eesti ja Äriregister",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Hellus on Valio Eesti poolt välja töötatud kasulikke piimhappebaktereid sisaldav piimatoodete sari, mida toodetakse Eestis."
+  },
+  {
+    "id": "prod-1798016621386-5",
+    "name": "Mucca piimatooted",
+    "brand": "Mucca",
+    "website": "rimibaltic.com",
+    "category": "Piimatooted",
+    "ownershipType": "foreign_corp",
+    "ownerCountry": "Rootsi",
+    "producedInEstonia": false,
+    "productionNote": "Toodetakse erinevates Balti riikide ja Euroopa lepingulistes piimatööstustes Rimi tellimusel.",
+    "parentCompany": "ICA Gruppen",
+    "ownershipChain": [
+      {
+        "level": "Bränd",
+        "name": "Mucca",
+        "country": "Rootsi"
+      },
+      {
+        "level": "Emaettevõte",
+        "name": "ICA Gruppen (Rimi Baltic)",
+        "country": "Rootsi"
+      }
+    ],
+    "source": "Rimi Eesti ja ICA Gruppen avalikud andmed",
+    "checkedAt": "2026-12-23",
+    "isSample": false,
+    "analyzedWith": "Gemini AI (gemini-3.5-flash-lite)",
+    "summary": "Mucca on Rimi jaeketi omatoodete bränd, mis pakub taskukohase hinnaga piimatooteid ja on müügil Eesti Rimi kauplustes."
+  },
+  {
     "id": "kalev-sokolaad",
     "name": "Kalev šokolaadid ja kommid",
     "brand": "Kalev",

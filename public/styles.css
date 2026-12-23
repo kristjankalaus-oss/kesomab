@@ -594,3 +594,89 @@ label { display: block; font-size: 0.86rem; font-weight: 600; margin-bottom: 0.3
   align-items: center;
   gap: 0.65rem;
 }
+
+/* Camera Barcode Scanner */
+.search-row--scan {
+  grid-template-columns: 1fr auto auto auto;
+}
+
+.btn--scan {
+  background: var(--surface-subtle);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+.btn--scan:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.scanner-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #090d0c;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+}
+
+#scanner-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.scanner-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.scanner-frame {
+  width: 78%;
+  height: 46%;
+  border: 2px solid rgba(34, 197, 94, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.42);
+  position: relative;
+  overflow: hidden;
+}
+
+.scanner-laser {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+  animation: scanline 2s ease-in-out infinite alternate;
+}
+
+@keyframes scanline {
+  from { top: 12%; }
+  to { top: 88%; }
+}
+
+.scanner-status {
+  margin: 0;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.barcode-manual-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (max-width: 760px) {
+  .search-row--scan {
+    grid-template-columns: 1fr;
+  }
+}

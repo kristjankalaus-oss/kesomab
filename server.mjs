@@ -360,23 +360,52 @@ const server = http.createServer(async (req, res) => {
         return sendJson(res, 200, { product: existing, source: 'database' });
       }
 
-      // 2. If looks like a barcode, try Open Food Facts
+      // 2. If looks like a barcode, try Open Food Facts first
       let offInfo = null;
-      if (/^\d{8,14}$/.test(query.replace(/\s/g, ''))) {
-        offInfo = await fetchOpenFoodFactsByBarcode(query);
+      const digitsOnly = query.replace(/\s/g, '');
+      const isBarcode = /^\d{8,14}$/.test(digitsOnly);
+      if (isBarcode) {
+        offInfo = await fetchOpenFoodFactsByBarcode(digitsOnly);
+        if (offInfo) {
+          const offBrand = (offInfo.brand || '').toLowerCase();
+          const offName = (offInfo.name || '').toLowerCase();
+          const matchedExisting = products.find((p) => {
+            const b = p.brand.toLowerCase();
+            return (offBrand && (offBrand.includes(b) || b.includes(offBrand))) || (offName && offName.includes(b));
+          });
+          if (matchedExisting && !body.forceAi) {
+            return sendJson(res, 200, {
+              product: matchedExisting,
+              source: 'barcode_db',
+              scannedName: offInfo.name || offInfo.brand,
+              barcode: digitsOnly,
+            });
+          }
+        }
       }
 
       if (!apiKey) {
+        if (offInfo) {
+          return sendJson(res, 400, {
+            error: `Triipkood tuvastati: „${offInfo.name || offInfo.brand}“ (${offInfo.brand || 'bränd teadmata'}), kuid seda brändi pole veel andmebaasis. Lisa Seadetes Gemini API võti, et omanik automaatselt kontrollida.`,
+          });
+        }
         return sendJson(res, 400, {
           error:
             'Toodet ei leitud kohalikust andmebaasist. Uute toodete automaatseks otsimiseks lisa Seadetes Gemini API võti (või lisa toode käsitsi).',
         });
       }
 
-      const analyzed = await lookupWithGemini(offInfo?.brand || offInfo?.name || query, offInfo, apiKey);
+      const lookupTerm = offInfo?.brand || offInfo?.name || (isBarcode ? `Triipkood ${digitsOnly}` : query);
+      const analyzed = await lookupWithGemini(lookupTerm, offInfo, apiKey);
       products.unshift(analyzed);
       await writeJsonFile(DATA_FILE, products);
-      return sendJson(res, 201, { product: analyzed, source: 'gemini' });
+      return sendJson(res, 201, {
+        product: analyzed,
+        source: 'gemini',
+        scannedName: offInfo?.name || '',
+        barcode: isBarcode ? digitsOnly : '',
+      });
     }
 
     if (url.pathname === '/api/bulk-generate' && req.method === 'POST') {

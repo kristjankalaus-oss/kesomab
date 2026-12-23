@@ -33,8 +33,17 @@ const toastEl = document.getElementById('toast');
 
 const detailDialog = document.getElementById('product-detail-dialog');
 const addDialog = document.getElementById('add-dialog');
+const scannerDialog = document.getElementById('scanner-dialog');
 const reportDialog = document.getElementById('report-dialog');
 const settingsDialog = document.getElementById('settings-dialog');
+
+const scannerState = {
+  stream: null,
+  rafId: null,
+  zxingControls: null,
+  active: false,
+  lookingUp: false,
+};
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -388,6 +397,166 @@ function setAddTab(tab) {
   document.getElementById('manual-add-form').hidden = tab !== 'manual';
 }
 
+// ========================
+// CAMERA BARCODE SCANNER
+// ========================
+
+function stopScanner() {
+  scannerState.active = false;
+  if (scannerState.rafId) {
+    cancelAnimationFrame(scannerState.rafId);
+    scannerState.rafId = null;
+  }
+  if (scannerState.zxingControls) {
+    try {
+      scannerState.zxingControls.stop();
+    } catch {}
+    scannerState.zxingControls = null;
+  }
+  if (scannerState.stream) {
+    scannerState.stream.getTracks().forEach((t) => t.stop());
+    scannerState.stream = null;
+  }
+  const video = document.getElementById('scanner-video');
+  if (video) video.srcObject = null;
+}
+
+async function handleDetectedBarcode(code) {
+  if (scannerState.lookingUp) return;
+  const clean = String(code || '').replace(/\D/g, '');
+  if (clean.length < 8) return;
+
+  scannerState.lookingUp = true;
+  stopScanner();
+
+  const statusEl = document.getElementById('scanner-status');
+  const errBox = document.getElementById('scanner-error');
+  errBox.hidden = true;
+  statusEl.textContent = `Triipkood ${clean} loetud! Kontrollin omanikku ja otsin alternatiive...`;
+
+  try {
+    const res = await fetch('/api/lookup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        query: clean,
+        apiKey: state.userGeminiKey || undefined,
+      }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || 'Triipkoodi kontrollimine ebaõnnestus.');
+
+    if (data.source === 'gemini') {
+      state.products.unshift(data.product);
+      renderStats();
+      renderProducts();
+    }
+
+    scannerDialog.close();
+    openProductDetail(data.product);
+    showToast(
+      data.scannedName
+        ? `Tuvastatud: ${data.scannedName}`
+        : `Triipkood ${clean} kontrollitud!`
+    );
+  } catch (err) {
+    errBox.textContent = err.message;
+    errBox.hidden = false;
+    statusEl.textContent = 'Proovi uuesti või sisesta triipkood allpool käsitsi.';
+  } finally {
+    scannerState.lookingUp = false;
+  }
+}
+
+function loadZxingScript() {
+  if (window.ZXingBrowser) return Promise.resolve(window.ZXingBrowser);
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/@zxing/browser@0.1.5/umd/zxing-browser.min.js';
+    s.onload = () => resolve(window.ZXingBrowser);
+    s.onerror = () => reject(new Error('Triipkoodi teegi laadimine ebaõnnestus.'));
+    document.head.appendChild(s);
+  });
+}
+
+async function startScanner() {
+  const statusEl = document.getElementById('scanner-status');
+  const errBox = document.getElementById('scanner-error');
+  const video = document.getElementById('scanner-video');
+  errBox.hidden = true;
+  document.getElementById('manual-barcode-input').value = '';
+  scannerDialog.showModal();
+
+  if (!navigator.mediaDevices?.getUserMedia) {
+    statusEl.textContent = 'Sellel seadmel/brauseril puudub kaamera tugi. Sisesta triipkood allpool käsitsi.';
+    return;
+  }
+
+  statusEl.textContent = 'Käivitan kaamerat...';
+  scannerState.active = true;
+
+  try {
+    // 1. Prefer native BarcodeDetector API (Chrome / Edge / Android)
+    if ('BarcodeDetector' in window) {
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: { ideal: 'environment' } },
+        audio: false,
+      });
+      if (!scannerState.active) {
+        stream.getTracks().forEach((t) => t.stop());
+        return;
+      }
+      scannerState.stream = stream;
+      video.srcObject = stream;
+      await video.play();
+
+      const detector = new window.BarcodeDetector({
+        formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e', 'code_128'],
+      });
+      statusEl.textContent = 'Suuna kaamera triipkoodile...';
+
+      const tick = async () => {
+        if (!scannerState.active || scannerState.lookingUp) return;
+        try {
+          const codes = await detector.detect(video);
+          if (codes.length > 0 && codes[0].rawValue) {
+            await handleDetectedBarcode(codes[0].rawValue);
+            return;
+          }
+        } catch {}
+        scannerState.rafId = requestAnimationFrame(tick);
+      };
+      scannerState.rafId = requestAnimationFrame(tick);
+      return;
+    }
+
+    // 2. Fallback to ZXing for Safari / Firefox
+    statusEl.textContent = 'Laadin skannerit...';
+    const ZXing = await loadZxingScript();
+    if (!scannerState.active) return;
+
+    const reader = new ZXing.BrowserMultiFormatReader();
+    statusEl.textContent = 'Suuna kaamera triipkoodile...';
+    scannerState.zxingControls = await reader.decodeFromConstraints(
+      { video: { facingMode: { ideal: 'environment' } } },
+      video,
+      (result) => {
+        if (result && scannerState.active && !scannerState.lookingUp) {
+          handleDetectedBarcode(result.getText());
+        }
+      }
+    );
+  } catch (err) {
+    stopScanner();
+    errBox.textContent =
+      err.name === 'NotAllowedError'
+        ? 'Kaamera luba keelati. Luba brauseris kaamera või sisesta triipkood käsitsi allpool.'
+        : `Kaamera käivitamine ebaõnnestus (${err.message}). Saad triipkoodi sisestada käsitsi allpool.`;
+    errBox.hidden = false;
+    statusEl.textContent = 'Kaamera pole saadaval.';
+  }
+}
+
 function setupDialogClose(dialog) {
   dialog.addEventListener('click', (e) => {
     if (e.target === dialog) dialog.close();
@@ -457,6 +626,16 @@ function bindEvents() {
       document.getElementById('ai-query-input').value = state.search.trim();
       openAddModal('ai');
     }
+  });
+
+  document.getElementById('open-scanner-btn').addEventListener('click', () => startScanner());
+
+  scannerDialog.addEventListener('close', () => stopScanner());
+
+  document.getElementById('manual-barcode-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const val = document.getElementById('manual-barcode-input').value.trim();
+    if (val) handleDetectedBarcode(val);
   });
 
   document.getElementById('open-add-btn').addEventListener('click', () => openAddModal('ai'));
@@ -698,6 +877,7 @@ function bindEvents() {
 
   setupDialogClose(detailDialog);
   setupDialogClose(addDialog);
+  setupDialogClose(scannerDialog);
   setupDialogClose(reportDialog);
   setupDialogClose(settingsDialog);
 }

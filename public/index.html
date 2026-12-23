@@ -48,12 +48,12 @@
           </div>
 
           <div class="controls-panel">
-            <form id="quick-search-form" class="search-row">
+            <form id="quick-search-form" class="search-row search-row--scan">
               <div class="search-field">
                 <input
                   type="search"
                   id="search-input"
-                  placeholder="Otsi toodet, brändi või triipkoodi (nt Kalev, Alma, Coca-Cola, Lay's, Farmi)..."
+                  placeholder="Otsi toodet, brändi või triipkoodi (nt Kalev, Alma, Coca-Cola, Lay's)..."
                   aria-label="Otsi toodet või brändi"
                 />
               </div>
@@ -62,7 +62,11 @@
                 <option value="all">Kõik kategooriad</option>
               </select>
 
-              <button type="submit" id="ai-lookup-btn" class="btn btn--primary">Otsi / kontrolli</button>
+              <button type="button" id="open-scanner-btn" class="btn btn--scan" title="Skaneeri toote triipkood kaameraga">
+                📷 Skaneeri
+              </button>
+
+              <button type="submit" id="ai-lookup-btn" class="btn btn--primary">Otsi</button>
             </form>
 
             <div class="filter-bar">
@@ -253,6 +257,40 @@
           <button type="submit" class="btn btn--primary">Saada parandus</button>
         </div>
       </form>
+    </dialog>
+
+    <!-- Triipkoodi skanneri modal -->
+    <dialog id="scanner-dialog" class="modal modal--narrow" aria-labelledby="scanner-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="scanner-title">Skaneeri toote triipkood</h2>
+          <p class="modal-subtitle">Suuna kaamera toote triipkoodile — näed kohe omanikku ja Eesti alternatiive.</p>
+        </div>
+        <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="scanner-viewport">
+          <video id="scanner-video" autoplay playsinline muted></video>
+          <div class="scanner-overlay" aria-hidden="true">
+            <div class="scanner-frame">
+              <div class="scanner-laser"></div>
+            </div>
+          </div>
+        </div>
+        <p id="scanner-status" class="scanner-status">Käivitan kaamerat...</p>
+        <div id="scanner-error" class="error-box" hidden></div>
+
+        <form id="manual-barcode-form" class="barcode-manual-row">
+          <input
+            type="text"
+            id="manual-barcode-input"
+            inputmode="numeric"
+            placeholder="Või sisesta triipkood käsitsi (nt 4740036000017)"
+            aria-label="Triipkoodi number"
+          />
+          <button type="submit" id="manual-barcode-btn" class="btn btn--primary">Kontrolli</button>
+        </form>
+      </div>
     </dialog>
 
     <!-- Seaded modal -->
