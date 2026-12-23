@@ -43,6 +43,37 @@ function el(tag, className, text) {
   return node;
 }
 
+function getInitials(brand) {
+  const words = String(brand || '?')
+    .replace(/[^a-zA-ZõäöüÕÄÖÜ0-9\s]/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+  return (words[0] || '?').slice(0, 2).toUpperCase();
+}
+
+function buildBrandAvatar(product, size = '') {
+  const box = el(
+    'div',
+    `brand-avatar brand-avatar--${product.ownershipType}${size ? ` brand-avatar--${size}` : ''}`
+  );
+  const fallbackText = getInitials(product.brand || product.name);
+  if (product.website) {
+    const img = document.createElement('img');
+    img.src = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(product.website)}&sz=128`;
+    img.alt = `${product.brand} logo`;
+    img.loading = 'lazy';
+    img.addEventListener('error', () => {
+      box.replaceChildren(document.createTextNode(fallbackText));
+    });
+    box.appendChild(img);
+  } else {
+    box.textContent = fallbackText;
+  }
+  return box;
+}
+
 let toastTimer;
 function showToast(msg) {
   toastEl.textContent = msg;
@@ -207,7 +238,10 @@ function renderProducts() {
     badges.appendChild(el('span', 'badge', p.category));
     card.appendChild(badges);
 
-    card.appendChild(el('h3', '', p.name));
+    const titleRow = el('div', 'card-title-row');
+    titleRow.appendChild(buildBrandAvatar(p));
+    titleRow.appendChild(el('h3', '', p.name));
+    card.appendChild(titleRow);
 
     const ownerLine = el('p', 'product-owner-line');
     ownerLine.append('Omanik: ');
@@ -243,6 +277,9 @@ function renderProducts() {
 
 function openProductDetail(p) {
   state.activeProduct = p;
+
+  const logoSlot = document.getElementById('detail-logo-slot');
+  logoSlot.replaceChildren(buildBrandAvatar(p, 'lg'));
 
   const badges = document.getElementById('detail-badges');
   badges.replaceChildren();
@@ -310,8 +347,13 @@ function openProductDetail(p) {
     for (const alt of alts) {
       const btn = el('button', 'alt-card');
       btn.type = 'button';
-      btn.appendChild(el('strong', '', alt.name));
-      btn.appendChild(el('small', '', `${alt.parentCompany} · 100% Eesti omanik`));
+      const row = el('div', 'alt-card-row');
+      row.appendChild(buildBrandAvatar(alt, 'sm'));
+      const txt = el('div');
+      txt.appendChild(el('strong', '', alt.name));
+      txt.appendChild(el('small', '', `${alt.parentCompany} · 100% Eesti`));
+      row.appendChild(txt);
+      btn.appendChild(row);
       btn.addEventListener('click', () => openProductDetail(alt));
       altGrid.appendChild(btn);
     }
@@ -330,6 +372,7 @@ function openProductDetail(p) {
 
 function openAddModal(tab = 'ai') {
   document.getElementById('ai-search-error').hidden = true;
+  document.getElementById('bulk-error').hidden = true;
   document.getElementById('manual-error').hidden = true;
   setAddTab(tab);
   updateAiUI();
@@ -341,6 +384,7 @@ function setAddTab(tab) {
     t.classList.toggle('is-active', t.dataset.tab === tab);
   });
   document.getElementById('ai-search-form').hidden = tab !== 'ai';
+  document.getElementById('bulk-gen-form').hidden = tab !== 'bulk';
   document.getElementById('manual-add-form').hidden = tab !== 'manual';
 }
 
@@ -365,6 +409,9 @@ async function loadData() {
   // Populate category selects
   categoryFilter.replaceChildren(el('option', '', 'Kõik kategooriad'));
   categoryFilter.firstChild.value = 'all';
+  const bulkCat = document.getElementById('bulk-category');
+  bulkCat.replaceChildren(el('option', '', 'Kõik kategooriad (sega)'));
+  bulkCat.firstChild.value = 'all';
   const mCat = document.getElementById('m-category');
   mCat.replaceChildren();
   for (const cat of state.categories) {
@@ -374,6 +421,9 @@ async function loadData() {
     const o2 = el('option', '', cat);
     o2.value = cat;
     mCat.appendChild(o2);
+    const o3 = el('option', '', cat);
+    o3.value = cat;
+    bulkCat.appendChild(o3);
   }
 
   updateAiUI();
@@ -454,6 +504,43 @@ function bindEvents() {
     } finally {
       btn.disabled = false;
       btn.textContent = 'Kontrolli ja lisa lehele';
+    }
+  });
+
+  document.getElementById('bulk-gen-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const errBox = document.getElementById('bulk-error');
+    const btn = document.getElementById('bulk-submit');
+    errBox.hidden = true;
+    btn.disabled = true;
+    btn.textContent = 'Gemini lisab tooteid...';
+
+    try {
+      const res = await fetch('/api/bulk-generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          category: document.getElementById('bulk-category').value,
+          count: Number(document.getElementById('bulk-count').value),
+          topic: document.getElementById('bulk-topic').value.trim(),
+          apiKey: state.userGeminiKey || undefined,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Hulgi lisamine ebaõnnestus.');
+
+      state.products = [...data.added, ...state.products];
+      document.getElementById('bulk-topic').value = '';
+      addDialog.close();
+      renderStats();
+      renderProducts();
+      showToast(`Lisati ${data.count} uut toodet koos logode ja omandiahelatega!`);
+    } catch (err) {
+      errBox.textContent = err.message;
+      errBox.hidden = false;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Genereeri ja lisa andmebaasi';
     }
   });
 

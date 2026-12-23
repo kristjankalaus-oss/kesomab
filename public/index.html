@@ -104,10 +104,13 @@
     <!-- Toote detailvaate modal -->
     <dialog id="product-detail-dialog" class="modal modal--wide" aria-labelledby="detail-title">
       <div class="modal-header">
-        <div>
-          <div id="detail-badges" class="card-badges"></div>
-          <h2 id="detail-title"></h2>
-          <p id="detail-meta" class="detail-meta"></p>
+        <div class="detail-header-left">
+          <div id="detail-logo-slot"></div>
+          <div>
+            <div id="detail-badges" class="card-badges"></div>
+            <h2 id="detail-title"></h2>
+            <p id="detail-meta" class="detail-meta"></p>
+          </div>
         </div>
         <button type="button" class="btn btn--icon" data-close-modal aria-label="Sulge">✕</button>
       </div>
@@ -133,7 +136,8 @@
       </div>
       <div class="modal-body">
         <div class="tabs" role="tablist">
-          <button type="button" class="tab is-active" data-tab="ai" role="tab">AI + Triipkoodi otsing</button>
+          <button type="button" class="tab is-active" data-tab="ai" role="tab">Otsi ühte (AI)</button>
+          <button type="button" class="tab" data-tab="bulk" role="tab">Lisa hulgi Geminiga</button>
           <button type="button" class="tab" data-tab="manual" role="tab">Lisa käsitsi</button>
         </div>
 
@@ -145,6 +149,35 @@
           <div class="modal-footer modal-footer--inline">
             <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
             <button type="submit" id="ai-search-submit" class="btn btn--primary">Kontrolli ja lisa lehele</button>
+          </div>
+        </form>
+
+        <form id="bulk-gen-form" class="form-stack" hidden>
+          <div class="form-row-2">
+            <div>
+              <label for="bulk-category">Kategooria</label>
+              <select id="bulk-category"></select>
+            </div>
+            <div>
+              <label for="bulk-count">Mitu uut toodet lisada?</label>
+              <select id="bulk-count">
+                <option value="5" selected>5 toodet</option>
+                <option value="8">8 toodet</option>
+                <option value="10">10 toodet</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="bulk-topic">Täpsustav teema (valikuline)</label>
+            <input type="text" id="bulk-topic" placeholder="nt Eesti juustud ja jogurtid, pesupulbrid, käsitööõlled või hommikuhelbed..." />
+          </div>
+          <div id="bulk-notice" class="notice-box">
+            Gemini lisab korraga nii Eesti omanikega tooteid kui ka tuntud välismaiseid brände (vältides duplikaate) koos brändi logode ja omandiahelatega.
+          </div>
+          <div id="bulk-error" class="error-box" hidden></div>
+          <div class="modal-footer modal-footer--inline">
+            <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+            <button type="submit" id="bulk-submit" class="btn btn--primary">Genereeri ja lisa andmebaasi</button>
           </div>
         </form>
 

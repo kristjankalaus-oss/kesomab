@@ -139,6 +139,7 @@ REEGLID:
 {
   "name": "Toote või brändi selge nimetus eesti keeles",
   "brand": "Brändi nimi",
+  "website": "Brändi ametlik domeen ilma https://-ta (nt paulig.ee või pringles.com)",
   "category": "Üks ülalolevatest kategooriatest",
   "ownershipType": "estonian" | "foreign_corp" | "asset_managers",
   "ownerCountry": "Omaniku päritoluriik, nt Eesti, Norra, Soome, USA, Šveits",
@@ -187,6 +188,7 @@ REEGLID:
     id: `prod-${Date.now()}`,
     name: parsed.name || query,
     brand: parsed.brand || query,
+    website: String(parsed.website || '').replace(/^https?:\/\//i, '').replace(/\/.*$/, '').trim(),
     category: CATEGORIES.includes(parsed.category) ? parsed.category : 'Muu',
     ownershipType: validType,
     ownerCountry: parsed.ownerCountry || 'Täpsustamisel',
@@ -200,6 +202,99 @@ REEGLID:
     analyzedWith: `Gemini AI (${model})`,
     summary: parsed.summary || '',
   };
+}
+
+async function bulkGenerateWithGemini(topic, category, count, existingBrands, apiKey) {
+  const safeCount = Math.min(10, Math.max(2, Number(count) || 5));
+  const prompt = `Sa oled neutraalne, faktipõhine Eesti poeriiuli ja tarbijainfo uurija.
+Genereeri ${safeCount} TUNTUD ja PÄRIS Eestis müüdavat toodet/brändi järgmisel teemal: "${topic || category}".
+Kategooria fookus: ${category === 'all' ? 'vabalt sobivad kategooriad' : category}.
+
+VÄGA OLULISED REEGLID:
+1. ÄRA KORDA neid juba olemasolevaid brände: ${existingBrands.join(', ')}.
+2. Lisa võimalusel tasakaalustatult nii 100% Eesti omanikega kohalikke tootjaid ("estonian") kui ka väliskontserne ("foreign_corp") ja suuri börsifirmasid ("asset_managers").
+3. Ole 100% faktipõhine — lisa ainult brände, mille omanikustruktuuris oled kindel.
+4. Vali iga toote "category" TÄPSELT sellest loetelust: ${CATEGORIES.join(', ')}.
+5. Vasta AINULT kehtiva JSON massiiviga (ilma markdowni koodiblokkideta), kus iga element on kujul:
+[
+  {
+    "name": "Toote/brändi selge nimetus eesti keeles",
+    "brand": "Brändi nimi",
+    "website": "Brändi ametlik domeen ilma https://-ta (nt paulig.ee)",
+    "category": "Kategooria loetelust",
+    "ownershipType": "estonian" | "foreign_corp" | "asset_managers",
+    "ownerCountry": "Omaniku päritoluriik",
+    "producedInEstonia": true | false,
+    "productionNote": "Ühe lausega, kus toodetakse",
+    "parentCompany": "Lõplik emaettevõte",
+    "ownershipChain": [
+      { "level": "Bränd", "name": "...", "country": "..." },
+      { "level": "Emaettevõte", "name": "...", "country": "..." }
+    ],
+    "source": "Avalik allikas (nt Äriregister, ettevõtte koduleht)",
+    "summary": "1-2 lausega neutraalne kokkuvõte"
+  }
+]`;
+
+  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.2,
+        responseMimeType: 'application/json',
+      },
+    }),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Gemini API viga (${res.status}): ${errText.slice(0, 200)}`);
+  }
+
+  const data = await res.json();
+  const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!raw) throw new Error('Gemini API ei tagastanud vastust.');
+
+  const parsedList = JSON.parse(raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim());
+  if (!Array.isArray(parsedList)) throw new Error('Gemini vastus ei olnud loend.');
+
+  const existingSet = new Set(existingBrands.map((b) => b.toLowerCase()));
+  const created = [];
+  const now = Date.now();
+
+  parsedList.forEach((p, idx) => {
+    const brand = String(p.brand || '').trim();
+    if (!brand || existingSet.has(brand.toLowerCase())) return;
+    existingSet.add(brand.toLowerCase());
+    const validType = ['estonian', 'foreign_corp', 'asset_managers'].includes(p.ownershipType)
+      ? p.ownershipType
+      : 'foreign_corp';
+    created.push({
+      id: `prod-${now}-${idx}`,
+      name: String(p.name || brand).trim(),
+      brand,
+      website: String(p.website || '').replace(/^https?:\/\//i, '').replace(/\/.*$/, '').trim(),
+      category: CATEGORIES.includes(p.category) ? p.category : 'Muu',
+      ownershipType: validType,
+      ownerCountry: String(p.ownerCountry || 'Täpsustamisel').trim(),
+      producedInEstonia: Boolean(p.producedInEstonia),
+      productionNote: String(p.productionNote || '').trim(),
+      parentCompany: String(p.parentCompany || brand).trim(),
+      ownershipChain: Array.isArray(p.ownershipChain) ? p.ownershipChain : [],
+      source: String(p.source || 'AI-põhine päring (kontrolli Äriregistrist)').trim(),
+      checkedAt: new Date().toISOString().slice(0, 10),
+      isSample: false,
+      analyzedWith: `Gemini AI (${model})`,
+      summary: String(p.summary || '').trim(),
+    });
+  });
+
+  return created;
 }
 
 async function serveStatic(reqPath, res) {
@@ -282,6 +377,32 @@ const server = http.createServer(async (req, res) => {
       products.unshift(analyzed);
       await writeJsonFile(DATA_FILE, products);
       return sendJson(res, 201, { product: analyzed, source: 'gemini' });
+    }
+
+    if (url.pathname === '/api/bulk-generate' && req.method === 'POST') {
+      const body = await readBody(req);
+      const topic = String(body.topic || '').trim();
+      const category = String(body.category || 'all').trim();
+      const count = Number(body.count || 5);
+      const apiKey = String(body.apiKey || process.env.GEMINI_API_KEY || '').trim();
+
+      if (!apiKey) {
+        return sendJson(res, 400, {
+          error: 'Automaatseks hulgi lisamiseks on vaja Gemini API võtit (lisa Seadetes ⚙ või serveri keskkonnamuutujana).',
+        });
+      }
+
+      const products = await readJsonFile(DATA_FILE, []);
+      const existingBrands = products.map((p) => p.brand);
+      const added = await bulkGenerateWithGemini(topic, category, count, existingBrands, apiKey);
+
+      if (added.length === 0) {
+        return sendJson(res, 400, { error: 'Uusi unikaalseid tooteid ei lisandunud. Proovi täpsemat teemat.' });
+      }
+
+      const next = [...added, ...products];
+      await writeJsonFile(DATA_FILE, next);
+      return sendJson(res, 201, { added, count: added.length });
     }
 
     if (url.pathname === '/api/products' && req.method === 'POST') {
